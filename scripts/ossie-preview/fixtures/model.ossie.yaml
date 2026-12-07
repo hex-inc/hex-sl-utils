@@ -7,13 +7,13 @@ datasets:
       - name: order_id
         datatype: Integer
         expression:
-          dialects:
+          nonportable_dialects:
             - dialect: ANSI_SQL
               expression: order_id
 metrics:
   - name: order_count
     datatype: Integer
     expression:
-      dialects:
+      nonportable_dialects:
         - dialect: ANSI_SQL
           expression: COUNT(orders.order_id)
